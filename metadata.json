@@ -1,0 +1,8 @@
+{
+  "name": "Astra AI Executive Assistant",
+  "description": "An elite administrative intelligence hub for itinerary orchestration, travel logistics, expense intelligence, and strategic communication.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
